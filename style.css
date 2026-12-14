@@ -1,0 +1,231 @@
+/* ===== Page ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 20px;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+}
+
+.page {
+    max-width: 900px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 20px;
+    background-color: white;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== Entête ===== */
+header {
+    position: relative;
+    overflow: hidden;
+    padding: 40px;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg, #e94560, #c72041);
+}
+
+/* grande icône transparente en haut à droite */
+header::after {
+    content: "🎬";
+    position: absolute;
+    top: -20px;
+    right: -10px;
+    font-size: 150px;
+    opacity: 0.1;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 40px;
+}
+
+header p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* ===== Formulaire ===== */
+form {
+    padding: 40px;
+}
+
+.info {
+    margin-bottom: 20px;
+    padding: 15px;
+    border-left: 4px solid #ffc107;
+    border-radius: 8px;
+    background-color: #fff3cd;
+    color: #856404;
+    font-size: 14px;
+}
+
+section {
+    margin-bottom: 35px;
+    padding: 25px;
+    border-left: 5px solid #e94560;
+    border-radius: 12px;
+    background: linear-gradient(to right, #f8f9fa, white);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #1a1a2e;
+    font-size: 22px;
+}
+
+/* deux champs côte à côte */
+.ligne {
+    display: flex;
+    gap: 15px;
+}
+
+.ligne .champ {
+    flex: 1;
+}
+
+.champ {
+    margin-bottom: 20px;
+}
+
+.champ > label {
+    display: block;
+    margin-bottom: 7px;
+    color: #2c3e50;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="date"],
+input[type="month"],
+input[type="number"],
+input[type="search"],
+input[type="url"],
+input[type="week"],
+input[type="time"],
+input[type="datetime-local"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 15px;
+}
+
+textarea {
+    min-height: 147px;
+    font-family: inherit;
+    resize: vertical;
+}
+
+/* ===== Boutons radio et cases à cocher ===== */
+fieldset {
+    padding: 20px 20px 10px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+}
+
+legend {
+    padding: 0 10px;
+    color: #e94560;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.choix {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    padding: 14px 8px;
+    border-radius: 8px;
+    background-color: white;
+    color: #2c3e50;
+    font-size: 15px;
+}
+
+.choix input {
+    width: 20px;
+    height: 20px;
+    accent-color: #e94560;
+}
+
+/* ===== Curseur et couleur ===== */
+.curseur {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 15px;
+}
+
+.curseur input {
+    flex: 1;
+    accent-color: #e94560;
+}
+
+.badge {
+    min-width: 60px;
+    padding: 8px 0;
+    border-radius: 20px;
+    background-color: #e94560;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+input[type="color"] {
+    width: 100px;
+    height: 48px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+}
+
+/* ===== Fichiers ===== */
+input[type="file"] {
+    padding: 12px;
+    border: 2px dashed #e0e0e0;
+    border-radius: 8px;
+    background-color: #fafafa;
+}
+
+small {
+    display: block;
+    margin-bottom: 15px;
+    color: #777;
+    font-size: 13px;
+}
+
+/* ===== Bouton d'envoi ===== */
+.envoi {
+    margin-top: 5px;
+    text-align: center;
+}
+
+button {
+    padding: 18px 50px;
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(135deg, #e94560, #c72041);
+    box-shadow: 0 5px 20px rgba(233, 69, 96, 0.3);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
